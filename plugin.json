@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "summo",
+  "version": "1.0.0",
+  "description": "Connects the agent to the user's Summo wallet: read balances, positions and activity, and file sends, swaps, perpetual futures trades, prediction bets, Earn deposits and local QR payments for the owner's phone to approve.",
+  "author": {
+    "name": "Summo",
+    "url": "https://summo.cash"
+  },
+  "homepage": "https://summo.cash/docs/agents",
+  "repository": "https://github.com/boazeb/summo-agent-plugin",
+  "license": "MIT",
+  "keywords": ["wallet", "payments", "stablecoins", "qr-payments", "perpetuals", "mcp"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "summo": { "trust": "untrusted" }
+      }
+    }
+  }
+}
